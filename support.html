@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --grund: #F7F7F2; --karte: #FFFFFF; --schrift: #1A1A1A; --leise: #4A4A4A; --akzent: #0B3D91; }
+  @media (prefers-color-scheme: dark) {
+    :root { --grund: #000000; --karte: #1C1C1C; --schrift: #FFFFFF; --leise: #BBBBBB; --akzent: #73B3FF; }
+  }
+  body { margin: 0; background: var(--grund); color: var(--schrift);
+         font: 1.15rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { color: var(--akzent); font-size: 2rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.35rem; margin-top: 2rem; }
+  .karte { background: var(--karte); border-radius: 14px; padding: 1rem 1.25rem; }
+  .leise { color: var(--leise); }
+  a { color: var(--akzent); }
+  hr { border: 0; border-top: 1px solid var(--leise); margin: 2.5rem 0 1rem; opacity: .4; }
+</style>
+<title>KobRePICtoCIFS – Hilfe und Kontakt</title>
+</head>
+<body>
+<main>
+  <h1>KobRePICtoCIFS</h1>
+  <p class="leise">Fotos und Videos sicher aufs eigene Netzlaufwerk · iPhone und iPad</p>
+
+  <div class="karte">
+    <p>Fragen, Fehler oder Wünsche? Schreiben Sie an
+    <a href="mailto:karl.heinz@koblmiller-reiter.com?subject=KobRePICtoCIFS">karl.heinz@koblmiller-reiter.com</a>.</p>
+  </div>
+
+  <h2>So funktioniert es</h2>
+  <ul>
+    <li><strong>Einrichten:</strong> Der Assistent fragt nach der Adresse Ihres NAS oder Computers, dem Namen der Freigabe und den Zugangsdaten. Danach prüft er die Verbindung und schreibt eine Testdatei, die er gleich wieder entfernt.</li>
+    <li><strong>Sichern:</strong> „Jetzt sichern“ kopiert neue Fotos und Videos, sortiert nach Jahr und Monat. Jede Datei wird danach zurückgelesen und mit einer Prüfsumme verglichen. Bereits Gesichertes wird nicht noch einmal übertragen.</li>
+    <li><strong>Nichts geht verloren:</strong> Die App löscht nichts auf dem Gerät und überschreibt oder löscht nichts auf dem Netzlaufwerk. Bricht die Verbindung ab, geht es beim nächsten Mal dort weiter.</li>
+  </ul>
+
+  <h2>Einstellungen</h2>
+  <p>Einfacher oder normaler Modus, vier Schriftgrößen, hoher Kontrast, Vorlesen und „Bildschirm anlassen“: Solange die App vorne ist, geht das Display nicht aus.</p>
+
+  <h2>Häufige Fragen</h2>
+  <p><strong>Muss die App offen bleiben?</strong><br>
+  Am sichersten ja. Wechseln Sie die App, versucht iOS die Sicherung noch eine Weile fortzusetzen. Wird das Gerät gesperrt, hält iOS sie meist an – beim nächsten Öffnen geht es weiter. Eine dauerhaft automatische Sicherung im Hintergrund lässt iOS nicht zuverlässig zu.</p>
+  <p><strong>„Der Server ist zu alt“ oder „kann nicht verschlüsseln“.</strong><br>
+  Schalten Sie im NAS „SMB3“ ein (meist unter Dateidienste). Das veraltete SMB1 unterstützt die App aus Sicherheitsgründen nicht.</p>
+  <p><strong>Manche Fotos werden übersprungen.</strong><br>
+  Bei „iPhone-Speicher optimieren“ liegen Originale teils nur in iCloud. Die App lädt sie nach; klappt das gerade nicht, versucht sie es beim nächsten Mal erneut.</p>
+  <p><strong>Wo sind meine Zugangsdaten gespeichert?</strong><br>
+  Nur auf Ihrem Gerät, das Passwort im Schlüsselbund. Löschen: Einstellungen → „Zugangsdaten vom Gerät löschen“.</p>
+
+  <h2>Verwendete Software</h2>
+  <p>Die App enthält die Bibliotheken AMSMB2 und libsmb2 (GNU Lesser General Public License 2.1), unverändert und dynamisch eingebunden. Quelltext: <a href="https://github.com/amosavian/AMSMB2">AMSMB2</a>, <a href="https://github.com/sahlberg/libsmb2">libsmb2</a>. Die genaue Version steht in der App unter „Über die App“; den Quelltext dieser Version senden wir auf Anfrage gern zu.</p>
+
+  <hr>
+  <h2 lang="en">Help and contact (English)</h2>
+  <div lang="en">
+  <p>Questions, bugs or wishes? Write to <a href="mailto:karl.heinz@koblmiller-reiter.com?subject=KobRePICtoCIFS">karl.heinz@koblmiller-reiter.com</a>.</p>
+  <p>KobRePICtoCIFS copies the photos and videos on your iPhone or iPad to your own network share (NAS, Windows) via SMB 3 with encryption. Each file is read back and verified with a checksum. Nothing is deleted on the device or overwritten on the share; interrupted backups resume. Keep the app open for best results – iOS may pause the backup when the device is locked. The app includes AMSMB2 and libsmb2 (LGPL 2.1), unmodified and dynamically linked; source code is available at the links above or on request.</p>
+  </div>
+
+  <p class="leise"><a href="datenschutz.html">Datenschutzerklärung / Privacy policy</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --grund: #F7F7F2; --karte: #FFFFFF; --schrift: #1A1A1A; --leise: #4A4A4A; --akzent: #0B3D91; }
+  @media (prefers-color-scheme: dark) {
+    :root { --grund: #000000; --karte: #1C1C1C; --schrift: #FFFFFF; --leise: #BBBBBB; --akzent: #73B3FF; }
+  }
+  body { margin: 0; background: var(--grund); color: var(--schrift);
+         font: 1.15rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  h1 { color: var(--akzent); font-size: 2rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.35rem; margin-top: 2rem; }
+  .karte { background: var(--karte); border-radius: 14px; padding: 1rem 1.25rem; }
+  .leise { color: var(--leise); }
+  a { color: var(--akzent); }
+  hr { border: 0; border-top: 1px solid var(--leise); margin: 2.5rem 0 1rem; opacity: .4; }
+</style>
+<title>KobRePICtoCIFS – Datenschutz</title>
+</head>
+<body>
+<main>
+  <h1>KobRePICtoCIFS</h1>
+  <p class="leise">Datenschutzerklärung · Stand: 10. Dezember 2026</p>
+
+  <div class="karte">
+    <p><strong>Kurz gesagt: KobRePICtoCIFS überträgt Ihre Fotos und Videos ausschließlich an das Netzlaufwerk, das Sie selbst eintragen. Der Entwickler und Dritte erhalten keinerlei Daten.</strong></p>
+  </div>
+
+  <h2>Was die App auf dem Gerät verarbeitet</h2>
+  <ul>
+    <li><strong>Fotos und Videos</strong> aus Ihrer Mediathek – nur mit Ihrer Erlaubnis und nur, um sie zu kopieren. Die App verändert und löscht nichts in der Mediathek.</li>
+    <li><strong>Zielangaben:</strong> Server-Adresse, Freigabe, Unterordner und Benutzername – in den App-Einstellungen auf dem Gerät.</li>
+    <li><strong>Passwort:</strong> ausschließlich im verschlüsselten Schlüsselbund des Geräts; es wird nicht in Geräte-Backups übernommen.</li>
+    <li><strong>Sicherungsübersicht:</strong> welche Datei wann mit welcher Prüfsumme gesichert wurde – lokal im App-Bereich.</li>
+  </ul>
+
+  <h2>Was übertragen wird</h2>
+  <p>Ihre Fotos und Videos gehen nur an das von Ihnen eingetragene Netzlaufwerk, standardmäßig verschlüsselt (SMB 3). Dort legt die App zusätzlich eine Liste mit Dateinamen, Prüfsummen, Größen und Aufnahmedatum ab (Ordner „.kobrepictocifs“), ohne Ortsdaten. Die App baut keine Verbindung zu anderen Servern auf.</p>
+
+  <h2>Kein Konto, keine Werbung, kein Tracking</h2>
+  <p>Es gibt kein Benutzerkonto, keine Werbung, keine In-App-Käufe, keine Analyse- oder Absturzdienste und kein Tracking.</p>
+
+  <h2>Berechtigungen</h2>
+  <p><strong>Fotos:</strong> zum Lesen der Mediathek. Geben Sie nur ausgewählte Fotos frei, werden nur diese gesichert. <strong>Lokales Netzwerk:</strong> für die Verbindung zu Ihrem Netzlaufwerk.</p>
+
+  <h2>Diagnosebericht</h2>
+  <p>Nur wenn Sie ihn selbst teilen. Er enthält Versionen, Einstellungen und Fehlerarten; Passwort, Benutzername, Serveradresse und Dateinamen werden vorher entfernt.</p>
+
+  <h2>Löschen</h2>
+  <p>Zugangsdaten: Einstellungen → „Zugangsdaten vom Gerät löschen“. Sicherungsübersicht: Einstellungen → Erweitert → „Lokale Sicherungsübersicht zurücksetzen“. Alles: App löschen. Die gesicherten Dateien auf Ihrem Netzlaufwerk bleiben erhalten und unterliegen Ihrer Verwaltung.</p>
+
+  <h2>Ihre Rechte</h2>
+  <p>Da der Entwickler keine Daten von Ihnen erhält, liegen bei ihm keine Daten vor, über die er Auskunft geben, die er berichtigen oder löschen könnte.</p>
+
+  <h2>Verantwortlich und Kontakt</h2>
+  <p>Karl Heinz Koblmiller-Reiter<br>
+  E-Mail: <a href="mailto:karl.heinz@koblmiller-reiter.com">karl.heinz@koblmiller-reiter.com</a></p>
+
+  <hr>
+  <h2 lang="en">Privacy policy (English)</h2>
+  <div lang="en">
+  <p><strong>In short: KobRePICtoCIFS sends your photos and videos only to the network share you configure yourself. Neither the developer nor any third party receives any data.</strong></p>
+  <p>The app reads your photo library only with your permission and never changes or deletes anything in it. Server address, share, folder and user name are stored in the app settings on your device; the password is stored only in the device keychain and is not included in device backups. A local list records which files were backed up. Files are transferred, encrypted by default (SMB 3), only to your share, together with a checksum list without location data. No account, no ads, no in-app purchases, no analytics, no crash reporting, no tracking. A diagnostic report is shared only if you do so, with secrets removed. Delete credentials in Settings; deleting the app removes all local data – files on your share remain yours.</p>
+  <p>Contact: Karl Heinz Koblmiller-Reiter, <a href="mailto:karl.heinz@koblmiller-reiter.com">karl.heinz@koblmiller-reiter.com</a></p>
+  </div>
+  <p class="leise"><a href="support.html">Hilfe und Kontakt / Help and contact</a></p>
+</main>
+</body>
+</html>
